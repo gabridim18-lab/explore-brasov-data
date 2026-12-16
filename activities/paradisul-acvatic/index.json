@@ -96,7 +96,9 @@
   "images": [
     "cover.webp",
     "image_01.webp",
-    "image_02.webp"
+    "image_02.webp",
+    "image_03.webp",
+    "image_04.webp"
   ],
 
   "priceLevel": null,
